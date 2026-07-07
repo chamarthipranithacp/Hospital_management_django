@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Bill</title>
+</head>
+<body>
+
+<h1>Patient Bill</h1>
+
+<p>Consultation : ₹500</p>
+
+<p>Medicine : ₹850</p>
+
+<p>Lab Test : ₹1500</p>
+
+<p><strong>Total : ₹2850</strong></p>
+
+</body>
+</html>
